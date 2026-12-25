@@ -1,0 +1,204 @@
+claim_id,payer,department,denial_reason,allowed_amount,expected_recovery,days_left
+CLM002570,Commercial C,Surgery,Missing information,15859.39,12622.78,88
+CLM009932,Commercial A,Surgery,Coding error,14805.26,8720.91,63
+CLM002336,Commercial A,Surgery,Missing information,9361.87,7451.28,103
+CLM003587,Medicaid,Surgery,Coding error,11216.45,6606.95,3
+CLM009506,Commercial A,Surgery,Coding error,10540.21,6208.62,62
+CLM002859,Commercial B,Orthopedics,Eligibility / coverage,14035.32,6029.99,117
+CLM005097,Commercial A,Orthopedics,Missing information,5800.39,4616.64,111
+CLM007810,Medicare,Orthopedics,Missing information,5694.06,4532.01,117
+CLM000483,Commercial A,Orthopedics,Coding error,7480.85,4406.53,58
+CLM009572,Commercial A,Orthopedics,Coding error,7126.09,4197.56,78
+CLM002714,Medicare,Surgery,Coding error,6871.88,4047.82,102
+CLM008910,Medicare,Surgery,Prior authorization,12910.26,4034.46,49
+CLM008376,Commercial A,Surgery,Eligibility / coverage,8743.85,3756.62,40
+CLM006714,Commercial A,Surgery,Eligibility / coverage,8717.57,3745.33,25
+CLM005957,Commercial A,Orthopedics,Missing information,4641.48,3694.24,34
+CLM009024,Medicaid,Surgery,Coding error,5628.05,3315.15,60
+CLM001567,Medicare,Surgery,Prior authorization,9847.89,3077.47,37
+CLM008002,Commercial C,Orthopedics,Coding error,5038.96,2968.15,84
+CLM001582,Medicaid,Orthopedics,Missing information,3595.38,2861.63,44
+CLM001614,Medicaid,Orthopedics,Missing information,3437.1,2735.65,21
+CLM007989,Commercial A,Cardiology,Medical necessity,8060.02,2730.01,21
+CLM000040,Commercial A,Surgery,Prior authorization,8146.48,2545.77,24
+CLM001653,Medicare,Surgery,Coding error,4230.35,2491.85,76
+CLM009160,Medicaid,Surgery,Prior authorization,7158.61,2237.07,90
+CLM003675,Commercial B,Surgery,Prior authorization,7106.37,2220.74,2
+CLM000269,Medicare,Orthopedics,Coding error,3665.7,2159.25,59
+CLM009022,Commercial C,Surgery,Medical necessity,6333.35,2145.17,57
+CLM002148,Commercial C,Orthopedics,Coding error,3468.55,2043.12,104
+CLM002934,Commercial B,Orthopedics,Eligibility / coverage,4679.04,2010.25,79
+CLM002635,Commercial A,Emergency,Coding error,3275.16,1929.2,110
+CLM005748,Commercial C,Orthopedics,Coding error,3170.1,1867.32,101
+CLM005680,Medicaid,Orthopedics,Coding error,3087.33,1818.56,5
+CLM009189,Commercial B,Cardiology,Eligibility / coverage,4225.3,1815.31,60
+CLM001208,Medicaid,Cardiology,Coding error,3081.34,1815.04,108
+CLM001392,Commercial B,Surgery,Eligibility / coverage,3962.26,1702.3,8
+CLM006519,Medicare,Surgery,Medical necessity,4973.01,1684.41,40
+CLM002611,Commercial B,Cardiology,Coding error,2675.76,1576.13,66
+CLM007816,Medicaid,Cardiology,Coding error,2672.35,1574.12,100
+CLM001250,Commercial C,Surgery,Prior authorization,4704.4,1470.12,3
+CLM009819,Medicaid,Orthopedics,Coding error,2472.44,1456.37,1
+CLM000365,Commercial A,Emergency,Eligibility / coverage,3219.42,1383.16,19
+CLM009243,Medicare,Orthopedics,Eligibility / coverage,3201.85,1375.61,4
+CLM009190,Commercial A,Surgery,Prior authorization,4185.19,1307.87,98
+CLM002497,Commercial A,Surgery,Prior authorization,4098.29,1280.72,106
+CLM001241,Commercial B,Orthopedics,Coding error,2166.89,1276.39,85
+CLM008963,Commercial A,Orthopedics,Medical necessity,3758.3,1272.97,102
+CLM006312,Commercial B,Orthopedics,Coding error,2023.08,1191.68,117
+CLM003565,Commercial C,Cardiology,Medical necessity,3503.35,1186.62,44
+CLM006985,Medicaid,Cardiology,Medical necessity,3444.44,1166.67,31
+CLM007507,Commercial C,Cardiology,Coding error,1969.01,1159.83,13
+CLM003722,Commercial A,Emergency,Coding error,1933.32,1138.8,26
+CLM000762,Medicare,Cardiology,Eligibility / coverage,2648.53,1137.89,8
+CLM009529,Commercial B,Cardiology,Eligibility / coverage,2587.93,1111.85,103
+CLM000692,Commercial C,Surgery,Prior authorization,3553.85,1110.58,120
+CLM004320,Medicaid,Surgery,Duplicate claim,8054.37,1098.32,46
+CLM004218,Medicare,Cardiology,Missing information,1359.83,1082.31,74
+CLM008726,Commercial C,Orthopedics,Eligibility / coverage,2463.35,1058.33,93
+CLM001112,Medicaid,Surgery,Duplicate claim,7720.84,1052.84,38
+CLM003535,Commercial A,Cardiology,Eligibility / coverage,2272.72,976.43,58
+CLM000814,Commercial A,Orthopedics,Duplicate claim,7043.51,960.48,6
+CLM005664,Medicare,Cardiology,Medical necessity,2821.07,955.52,51
+CLM001905,Commercial A,Radiology,Missing information,1189.61,946.83,62
+CLM006217,Commercial A,Cardiology,Medical necessity,2755.28,933.24,77
+CLM004062,Commercial A,Emergency,Eligibility / coverage,2092.24,898.89,79
+CLM002490,Commercial A,Emergency,Coding error,1448.82,853.41,8
+CLM002092,Commercial B,Emergency,Missing information,1051.42,836.84,76
+CLM008498,Commercial C,Cardiology,Eligibility / coverage,1938.59,832.88,7
+CLM004568,Medicare,Emergency,Missing information,1015.31,808.1,19
+CLM007370,Commercial C,Radiology,Missing information,1002.62,798.0,50
+CLM007593,Commercial B,Emergency,Missing information,1001.78,797.34,85
+CLM002207,Commercial A,Radiology,Missing information,995.45,792.3,115
+CLM006516,Medicaid,Cardiology,Missing information,992.8,790.19,108
+CLM001429,Commercial B,Emergency,Eligibility / coverage,1762.13,757.06,90
+CLM002853,Commercial B,Emergency,Coding error,1271.4,748.91,101
+CLM004719,Commercial A,Emergency,Eligibility / coverage,1695.43,728.41,23
+CLM005628,Commercial B,Cardiology,Medical necessity,2000.7,677.66,45
+CLM004428,Medicare,Emergency,Missing information,833.26,663.21,68
+CLM009455,Commercial A,Surgery,Duplicate claim,4806.99,655.5,24
+CLM000033,Medicaid,Orthopedics,Eligibility / coverage,1507.68,647.74,87
+CLM000227,Medicare,Orthopedics,Medical necessity,1907.92,646.23,81
+CLM006960,Commercial C,Emergency,Eligibility / coverage,1449.81,622.88,115
+CLM000328,Commercial A,Emergency,Eligibility / coverage,1430.92,614.77,66
+CLM000754,Medicaid,Emergency,Coding error,1037.73,611.27,118
+CLM003308,Medicare,Emergency,Prior authorization,1952.39,610.12,88
+CLM003754,Commercial B,Emergency,Eligibility / coverage,1364.62,586.28,53
+CLM008948,Commercial B,Emergency,Eligibility / coverage,1327.05,570.14,9
+CLM002994,Commercial A,Emergency,Prior authorization,1791.58,559.87,20
+CLM005589,Medicaid,Emergency,Coding error,915.13,539.05,50
+CLM001309,Medicare,Emergency,Missing information,675.07,537.3,84
+CLM008524,Medicaid,Emergency,Eligibility / coverage,1240.3,532.87,96
+CLM009055,Commercial B,Emergency,Prior authorization,1579.61,493.63,73
+CLM000195,Medicare,Emergency,Eligibility / coverage,1144.92,491.89,93
+CLM009807,Commercial A,Emergency,Eligibility / coverage,1105.54,474.97,7
+CLM007754,Commercial B,Radiology,Medical necessity,1389.0,470.47,116
+CLM007572,Commercial C,Emergency,Eligibility / coverage,1059.65,455.26,57
+CLM001163,Commercial B,Radiology,Missing information,558.48,444.5,71
+CLM006940,Medicare,Emergency,Medical necessity,1283.89,434.87,12
+CLM007149,Commercial B,Emergency,Coding error,727.08,428.28,76
+CLM006463,Commercial A,Emergency,Prior authorization,1342.49,419.53,26
+CLM000135,Commercial A,Surgery,Timely filing,10053.15,418.88,99
+CLM009828,Medicaid,Emergency,Eligibility / coverage,961.25,412.98,25
+CLM000091,Medicare,Cardiology,Medical necessity,1187.37,402.17,90
+CLM008056,Commercial A,Emergency,Eligibility / coverage,863.03,370.78,7
+CLM004728,Medicare,Emergency,Eligibility / coverage,815.55,350.38,85
+CLM000424,Medicare,Radiology,Missing information,439.49,349.8,32
+CLM002128,Medicaid,Cardiology,Medical necessity,983.66,333.18,17
+CLM009621,Medicare,Cardiology,Prior authorization,1042.88,325.9,106
+CLM003945,Medicare,Emergency,Medical necessity,954.0,323.13,92
+CLM002021,Commercial A,Radiology,Prior authorization,1003.89,313.72,24
+CLM000263,Medicaid,Emergency,Medical necessity,876.06,296.73,116
+CLM009981,Medicare,Emergency,Prior authorization,934.26,291.96,50
+CLM001320,Commercial B,Radiology,Eligibility / coverage,676.53,290.66,53
+CLM001472,Medicare,Radiology,Prior authorization,893.66,279.27,22
+CLM004833,Commercial A,Laboratory,Missing information,349.43,278.12,51
+CLM004436,Commercial A,Orthopedics,Timely filing,6534.26,272.26,82
+CLM001809,Medicaid,Unknown,Eligibility / coverage,613.36,263.52,35
+CLM004282,Medicaid,Emergency,Eligibility / coverage,610.32,262.21,10
+CLM008212,Commercial C,Orthopedics,Timely filing,6115.58,254.82,98
+CLM001077,Commercial A,Emergency,Eligibility / coverage,591.47,254.11,118
+CLM002862,Commercial A,Laboratory,Missing information,307.85,245.02,53
+CLM008828,Commercial C,Radiology,Prior authorization,777.36,242.92,26
+CLM006397,Commercial B,Radiology,Prior authorization,774.77,242.12,48
+CLM003545,Medicaid,Emergency,Eligibility / coverage,557.9,239.69,19
+CLM008526,Commercial B,Radiology,Eligibility / coverage,557.27,239.42,36
+CLM005439,Commercial C,Laboratory,Missing information,288.55,229.66,118
+CLM003568,Medicaid,Emergency,Eligibility / coverage,518.75,222.87,81
+CLM009050,Medicaid,Cardiology,Prior authorization,675.68,211.15,73
+CLM003253,Medicare,Radiology,Eligibility / coverage,488.59,209.91,47
+CLM003519,Commercial A,Radiology,Prior authorization,666.05,208.14,45
+CLM005046,Commercial C,Laboratory,Missing information,258.17,205.48,42
+CLM008363,Medicaid,Emergency,Medical necessity,605.22,204.99,92
+CLM005560,Medicare,Laboratory,Missing information,255.27,203.17,35
+CLM002694,Commercial C,Radiology,Prior authorization,620.24,193.82,29
+CLM001721,Medicare,Emergency,Prior authorization,606.03,189.38,120
+CLM005021,Commercial C,Laboratory,Missing information,230.41,183.39,119
+CLM005193,Medicare,Radiology,Prior authorization,562.91,175.91,53
+CLM001289,Medicaid,Radiology,Prior authorization,536.37,167.62,93
+CLM009723,Medicaid,Radiology,Prior authorization,534.42,167.01,43
+CLM002273,Commercial B,Radiology,Prior authorization,532.83,166.51,51
+CLM005273,Commercial B,Emergency,Prior authorization,511.19,159.75,37
+CLM002396,Commercial C,Radiology,Eligibility / coverage,371.18,159.47,94
+CLM007325,Commercial B,Radiology,Coding error,236.85,139.51,46
+CLM006813,Medicaid,Laboratory,Coding error,225.1,132.59,76
+CLM008797,Medicaid,Emergency,Prior authorization,421.46,131.71,48
+CLM003183,Medicaid,Emergency,Prior authorization,397.04,124.08,80
+CLM002912,Medicare,Radiology,Prior authorization,385.56,120.49,81
+CLM005693,Commercial A,Radiology,Prior authorization,370.06,115.64,96
+CLM003989,Commercial C,Laboratory,Eligibility / coverage,267.78,115.05,55
+CLM001835,Medicare,Radiology,Prior authorization,362.56,113.3,20
+CLM005720,Medicare,Cardiology,Timely filing,2687.62,111.98,35
+CLM009327,Commercial A,Laboratory,Missing information,135.39,107.76,30
+CLM006815,Commercial A,Laboratory,Coding error,167.02,98.38,27
+CLM000389,Medicare,Emergency,Timely filing,2327.92,97.0,61
+CLM007385,Medicare,Emergency,Timely filing,2296.83,95.7,90
+CLM009062,Commercial C,Laboratory,Eligibility / coverage,210.88,90.6,27
+CLM003124,Medicaid,Unknown,Missing information,111.33,88.61,102
+CLM002484,Medicaid,Laboratory,Missing information,109.92,87.49,23
+CLM007925,Commercial B,Laboratory,Coding error,146.98,86.58,12
+CLM004712,Medicare,Cardiology,Timely filing,1960.3,81.68,33
+CLM001478,Commercial C,Laboratory,Coding error,137.54,81.02,101
+CLM004528,Commercial A,Laboratory,Eligibility / coverage,183.85,78.99,74
+CLM004424,Medicare,Laboratory,Coding error,130.0,76.58,91
+CLM001351,Commercial B,Emergency,Timely filing,1831.74,76.32,96
+CLM002900,Medicaid,Unknown,Eligibility / coverage,169.01,72.61,2
+CLM009382,Medicaid,Laboratory,Eligibility / coverage,168.51,72.4,69
+CLM009410,Commercial A,Laboratory,Missing information,87.75,69.84,117
+CLM008644,Medicaid,Radiology,Duplicate claim,510.85,69.66,17
+CLM003276,Commercial B,Laboratory,Eligibility / coverage,153.46,65.93,80
+CLM002084,Medicare,Cardiology,Timely filing,1536.11,64.0,51
+CLM007247,Commercial B,Emergency,Timely filing,1451.88,60.5,101
+CLM002918,Commercial B,Laboratory,Prior authorization,180.34,56.36,60
+CLM004504,Medicaid,Laboratory,Eligibility / coverage,128.17,55.07,99
+CLM005099,Commercial B,Laboratory,Prior authorization,176.18,55.06,44
+CLM003892,Commercial A,Laboratory,Prior authorization,174.2,54.44,94
+CLM009930,Commercial A,Laboratory,Eligibility / coverage,125.33,53.85,49
+CLM007494,Medicare,Emergency,Timely filing,1291.3,53.8,45
+CLM002153,Commercial B,Laboratory,Medical necessity,154.82,52.44,55
+CLM006140,Medicaid,Laboratory,Medical necessity,152.27,51.58,29
+CLM003147,Commercial B,Laboratory,Eligibility / coverage,119.76,51.45,57
+CLM005287,Commercial B,Laboratory,Prior authorization,164.47,51.4,76
+CLM002604,Commercial B,Emergency,Timely filing,1113.0,46.38,93
+CLM002613,Medicaid,Emergency,Timely filing,1109.22,46.22,101
+CLM001427,Medicare,Laboratory,Prior authorization,144.54,45.17,8
+CLM003327,Medicaid,Laboratory,Eligibility / coverage,101.67,43.68,119
+CLM008034,Medicaid,Laboratory,Coding error,71.23,41.96,92
+CLM008076,Medicaid,Laboratory,Eligibility / coverage,96.9,41.63,83
+CLM006092,Medicare,Laboratory,Medical necessity,122.15,41.37,108
+CLM005729,Commercial C,Laboratory,Prior authorization,127.67,39.9,38
+CLM004889,Medicaid,Laboratory,Eligibility / coverage,90.33,38.81,60
+CLM002581,Medicare,Emergency,Timely filing,913.68,38.07,63
+CLM006005,Medicare,Emergency,Timely filing,886.95,36.96,7
+CLM004087,Commercial A,Emergency,Timely filing,832.49,34.69,56
+CLM002175,Medicaid,Laboratory,Prior authorization,103.04,32.2,89
+CLM009217,Commercial C,Laboratory,Eligibility / coverage,70.51,30.29,44
+CLM006360,Medicaid,Laboratory,Prior authorization,89.28,27.9,109
+CLM005612,Commercial A,Radiology,Timely filing,643.18,26.8,33
+CLM007188,Medicaid,Laboratory,Prior authorization,84.9,26.53,4
+CLM005018,Medicaid,Laboratory,Duplicate claim,193.38,26.37,73
+CLM002600,Commercial C,Radiology,Timely filing,528.73,22.03,51
+CLM003597,Commercial B,Radiology,Timely filing,443.23,18.47,13
+CLM002365,Commercial A,Laboratory,Timely filing,344.97,14.37,75
+CLM005061,Medicare,Radiology,Timely filing,227.02,9.46,62
+CLM009286,Medicare,Laboratory,Timely filing,100.12,4.17,14
